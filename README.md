@@ -31,6 +31,17 @@
 
 ## 历年真题
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="03_历年真题（分年无留白版）/2013.pdf"><img src="assets/previews/exam-2013-page-1.png" alt="2013 年数理统计试卷第一页预览" width="330"></a></td>
+    <td align="center" width="50%"><a href="03_历年真题（分年无留白版）/2025A.pdf"><img src="assets/previews/exam-2025A-page-1.png" alt="2025A 年数理统计试卷第一页预览" width="330"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>2013 年试卷</strong><br>点击图片打开完整试卷 PDF</td>
+    <td align="center"><strong>2025A 年试卷</strong><br>点击图片打开完整试卷 PDF</td>
+  </tr>
+</table>
+
 - **分年无留白版**：2013—2025A 年，共 17 份 PDF，便于按年份浏览、打印和练习。
 - **整合留白练习版**：将历年试卷合订并保留书写空间，适合打印或平板作答。
 
@@ -88,6 +99,11 @@
 
 ## 课程教材
 
+<p align="center">
+  <a href="01_课程教材/数理统计（第四版）（科学出版社）.pdf"><img src="assets/previews/textbook-first-page.png" alt="《数理统计（第四版）》（科学出版社）封面" width="300"></a>
+</p>
+<p align="center"><strong>《数理统计（第四版）》· 科学出版社</strong><br>点击封面打开教材 PDF</p>
+
 <table align="center">
   <thead><tr><th align="center">教材</th><th align="center">用途</th><th align="center">文件</th></tr></thead>
   <tbody><tr><td align="center">《数理统计（第四版）》，科学出版社</td><td align="center">课程教材与复习参考</td><td align="center"><a href="01_课程教材/数理统计（第四版）（科学出版社）.pdf">阅读 / 下载</a></td></tr></tbody>
@@ -110,6 +126,7 @@
 04_历年真题（整合留白练习版）/
   西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf
 assets/                       封面、学校标识与 LinX 标识
+  previews/                   真题首页与课程教材封面预览
   charts/                     考点覆盖图、逐卷热力图及来源校验
 ~~~
 

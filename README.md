@@ -48,17 +48,30 @@
   </tbody>
 </table>
 
-## 真题考点热力图
+<!-- charts-gallery:start -->
+## 考点分布与知识脉络
 
-以下图表依据考点分析报告的统计口径整理，范围为 2013—2025A 年共 17 份试卷；只统计当前考试范围内题目明确考查的内容。
+以下图表依据最新版考点分析报告整理，统计 2013—2025A 年 17 份试卷，只纳入当前考试范围内明确考查的内容。点击图表可查看高清图。
 
-### 高频考点覆盖
+<p align="center">
+  <a href="assets/charts/topic-coverage.png"><img src="assets/charts/topic-coverage.png" alt="历年真题高频考点覆盖图" width="880"></a>
+</p>
+<p align="center"><strong>高频考点覆盖</strong> · 覆盖份数是出现过该考点的试卷数，各考点之间可能重叠，不可相加作为总题数或分值。</p>
 
-<p align="center"><img src="assets/topic-coverage.png" alt="历年真题高频考点覆盖图" width="900"></p>
+<p align="center">
+  <a href="assets/charts/exam-heatmap-1.png"><img src="assets/charts/exam-heatmap-1.png" alt="逐卷题型热力图：统计基础、抽样分布、参数估计与区间估计" width="880"></a>
+</p>
+<p align="center"><strong>逐卷题型热力图：统计基础、抽样分布、参数估计与区间估计</strong></p>
 
-覆盖份数表示某考点出现过的试卷数量。不同考点之间可以重叠，不应相加作为总题数或总分值。
+<details>
+<summary><strong>展开查看：假设检验、贝叶斯估计、方差分析与回归分析</strong></summary>
 
-### 逐卷题型热力图
+<p align="center">
+  <a href="assets/charts/exam-heatmap-2.png"><img src="assets/charts/exam-heatmap-2.png" alt="逐卷题型热力图：假设检验、贝叶斯估计、方差分析与回归分析" width="880"></a>
+</p>
+<p align="center">逐卷题型热力图 · 色深表示题型组合，不表示难度或分值。</p>
+
+</details>
 
 <table align="center">
   <thead><tr><th align="center">色阶</th><th align="center">含义</th></tr></thead>
@@ -70,13 +83,8 @@
   </tbody>
 </table>
 
-<p align="center"><strong>统计基础、抽样分布、参数估计与区间估计</strong></p>
-<p align="center"><img src="assets/exam-heatmap-1.png" alt="逐卷题型热力图：统计基础与参数估计" width="100%"></p>
-
-<p align="center"><strong>假设检验、贝叶斯估计、方差分析与回归分析</strong></p>
-<p align="center"><img src="assets/exam-heatmap-2.png" alt="逐卷题型热力图：检验、贝叶斯、方差分析与回归" width="100%"></p>
-
-色深表示题型组合，不表示难度或分值；完整题号与考点对应关系见考点分析报告。图表来源与校验信息见 [figure-sources.json](assets/figure-sources.json)。
+完整题号与考点对应关系见考点分析报告。图表来源和图像校验值见 [figure-sources.json](assets/charts/figure-sources.json)。
+<!-- charts-gallery:end -->
 
 ## 课程教材
 
@@ -101,7 +109,8 @@
   2013.pdf … 2025A.pdf
 04_历年真题（整合留白练习版）/
   西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf
-assets/                       封面、热力图、学校标识与 LinX 标识
+assets/                       封面、学校标识与 LinX 标识
+  charts/                     考点覆盖图、逐卷热力图及来源校验
 ~~~
 
 ## 核对与使用

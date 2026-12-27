@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-27T03:03:31.847340+00:00",
+  "reports": [
+    {
+      "original": "数理统计考试范围与历年真题考点分析（2026版）.pdf",
+      "watermarked": "数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf",
+      "pages": 37,
+      "text_equal_all_pages": true,
+      "bookmarks_equal": true,
+      "links_equal_all_pages": true,
+      "page_dimensions_and_rotations_equal": true,
+      "cover_pixels_equal": true,
+      "original_sha256": "b76ddbdca6d4f5923061e916cadbd7f7a0e118f5d99af7cdcdf82d46e506f28a",
+      "watermarked_sha256": "a99585efa8e7e10ff491b67f53d5f43eb7ce0fe605e3e1c4d4220e6ca1ab2629"
+    },
+    {
+      "original": "数理统计知识点与考点精讲（考试范围配套版）.pdf",
+      "watermarked": "数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf",
+      "pages": 285,
+      "text_equal_all_pages": true,
+      "bookmarks_equal": true,
+      "links_equal_all_pages": true,
+      "page_dimensions_and_rotations_equal": true,
+      "cover_pixels_equal": true,
+      "original_sha256": "d9866bb8373ec9d68cc51f4cf5402ebb5e767dd1a6f168d7596debaf08deece9",
+      "watermarked_sha256": "5a06092d31491db05f45b42c264364ea91088c2e88fde29d9f811d1b5c00487a"
+    }
+  ]
+}

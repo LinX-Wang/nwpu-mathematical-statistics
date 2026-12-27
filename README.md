@@ -1,71 +1,122 @@
-﻿# 西北工业大学硕士课程《数理统计》学习资料
+<div align="center">
+  <img src="assets/NWPU校名标识.png" alt="西北工业大学" width="300">
+  <p>西北工业大学 · 硕士课程学习资料</p>
+  <h1>数理统计</h1>
+  <p><strong>考点分析 · 考点精讲 · 2013—2025A 年真题</strong></p>
+  <p>整理制作：LinX ｜ 2026 年 12 月整理</p>
+  <p>
+    <a href="02_复习报告/考点分析/数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf">查考点分析</a> ·
+    <a href="02_复习报告/考点精讲/数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf">读考点精讲</a> ·
+    <a href="03_历年真题（分年无留白版）">分年真题</a> ·
+    <a href="04_历年真题（整合留白练习版）/西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf">留白练习版</a>
+  </p>
+</div>
 
-**NWPU Graduate Course · Mathematical Statistics**  
-LinX 整理｜历年真题 · 考点分析 · 考点精讲 · 教材
+面向西北工业大学硕士课程《数理统计》的学习与复习资料集。可先用考点分析报告定位范围与真题，再读考点精讲，最后配合分年试卷和整合留白版练习。
 
-<p>
-  <img src="assets/NWPU校名标识.png" alt="西北工业大学" width="360">
-</p>
+## 复习报告
 
-<p>
-  <a href="reports/考点分析/数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf"><img src="assets/course-cover.png" alt="考点分析报告封面" width="250"></a>
-  <a href="reports/考点精讲/数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf"><img src="assets/notes-cover.png" alt="考点精讲报告封面" width="250"></a>
-  <a href="exams/combined/西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf"><img src="assets/workbook-cover.png" alt="历年试卷留白练习版封面" width="250"></a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="02_复习报告/考点分析/数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf"><img src="assets/course-cover.png" alt="考试范围与历年真题考点分析报告封面" width="330"></a></td>
+    <td align="center" width="50%"><a href="02_复习报告/考点精讲/数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf"><img src="assets/notes-cover.png" alt="数理统计知识点与考点精讲报告封面" width="330"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>考点分析报告 · 37 页</strong><br>考试范围、考频热力图与历年真题索引</td>
+    <td align="center"><strong>考点精讲报告 · 285 页</strong><br>概念、公式、方法、真题讲解与计算器速查</td>
+  </tr>
+</table>
 
-*点击封面可打开对应 PDF。*
+两份报告均为水印版，点击封面可打开 PDF。
 
-本仓库集中整理西北工业大学硕士课程《数理统计》的复习与练习资料，包括第四版教材、两份水印报告、2013—2025A 年 17 份分卷真题及整合留白练习版，共 21 份学习资料。按“查考点 → 看精讲 → 分题练习 → 整卷训练”使用即可。
+## 历年真题
 
-**整理者：** [LinX-Wang](https://github.com/LinX-Wang) · **本次整理日期：** 2026-12-27
+- **分年无留白版**：2013—2025A 年，共 17 份 PDF，便于按年份浏览、打印和练习。
+- **整合留白练习版**：将历年试卷合订并保留书写空间，适合打印或平板作答。
 
-## 快速获取
+<table align="center">
+  <thead>
+    <tr><th align="center">年份／卷次</th><th align="center">试卷</th><th align="center">年份／卷次</th><th align="center">试卷</th><th align="center">年份／卷次</th><th align="center">试卷</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center">2013</td><td align="center"><a href="03_历年真题（分年无留白版）/2013.pdf">阅读 PDF</a></td><td align="center">2014</td><td align="center"><a href="03_历年真题（分年无留白版）/2014.pdf">阅读 PDF</a></td><td align="center">2015</td><td align="center"><a href="03_历年真题（分年无留白版）/2015.pdf">阅读 PDF</a></td></tr>
+    <tr><td align="center">2016</td><td align="center"><a href="03_历年真题（分年无留白版）/2016.pdf">阅读 PDF</a></td><td align="center">2017</td><td align="center"><a href="03_历年真题（分年无留白版）/2017.pdf">阅读 PDF</a></td><td align="center">2018</td><td align="center"><a href="03_历年真题（分年无留白版）/2018.pdf">阅读 PDF</a></td></tr>
+    <tr><td align="center">2019</td><td align="center"><a href="03_历年真题（分年无留白版）/2019.pdf">阅读 PDF</a></td><td align="center">2020</td><td align="center"><a href="03_历年真题（分年无留白版）/2020.pdf">阅读 PDF</a></td><td align="center">2021</td><td align="center"><a href="03_历年真题（分年无留白版）/2021.pdf">阅读 PDF</a></td></tr>
+    <tr><td align="center">2021A</td><td align="center"><a href="03_历年真题（分年无留白版）/2021A.pdf">阅读 PDF</a></td><td align="center">2022A</td><td align="center"><a href="03_历年真题（分年无留白版）/2022A.pdf">阅读 PDF</a></td><td align="center">2022B</td><td align="center"><a href="03_历年真题（分年无留白版）/2022B.pdf">阅读 PDF</a></td></tr>
+    <tr><td align="center">2023A</td><td align="center"><a href="03_历年真题（分年无留白版）/2023A.pdf">阅读 PDF</a></td><td align="center">2023B</td><td align="center"><a href="03_历年真题（分年无留白版）/2023B.pdf">阅读 PDF</a></td><td align="center">2024A</td><td align="center"><a href="03_历年真题（分年无留白版）/2024A.pdf">阅读 PDF</a></td></tr>
+    <tr><td align="center">2024B</td><td align="center"><a href="03_历年真题（分年无留白版）/2024B.pdf">阅读 PDF</a></td><td align="center">2025A</td><td align="center"><a href="03_历年真题（分年无留白版）/2025A.pdf">阅读 PDF</a></td><td align="center">整合留白版</td><td align="center"><a href="04_历年真题（整合留白练习版）/西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf">阅读 PDF</a></td></tr>
+  </tbody>
+</table>
 
-| 资料 | 内容与用途 | 文件 |
-|---|---|---|
-| 考点分析报告（2026版，水印版） | 考试范围图片、六章十八节清单、考频热力图、按卷与按考点的双向索引 | [打开 PDF](reports/考点分析/数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf) |
-| 考点精讲报告（考试范围配套版，水印版） | 概念公式、方法推导、真题讲解，以及统计计算器操作速查 | [打开 PDF](reports/考点精讲/数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf) |
-| 历年试卷留白练习版 | 17 份试卷整合，保留演算空间，适合打印练习 | [打开 PDF](exams/combined/西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf) |
-| 第四版教材（科学出版社） | 课程学习参考 | [数理统计（第四版）（科学出版社）](textbook/数理统计（第四版）（科学出版社）.pdf) |
+## 真题考点热力图
 
-下载单个文件：打开 PDF 页面后使用 GitHub 的下载按钮；下载全部资料：仓库首页选择 **Code → Download ZIP**。教材文件较大，GitHub 若无法在线预览，下载后阅读即可。
+以下图表依据考点分析报告的统计口径整理，范围为 2013—2025A 年共 17 份试卷；只统计当前考试范围内题目明确考查的内容。
 
-## 分年份无留白试卷
+### 高频考点覆盖
 
-每份 PDF 收录对应卷次的紧凑题面，适合浏览和打印。2021 年未标 A/B 的卷次保留为“2021”；另有独立的 2021A 卷。2022A、2023A 对应当前整理的 A 卷。
+<p align="center"><img src="assets/topic-coverage.png" alt="历年真题高频考点覆盖图" width="900"></p>
 
-| 年份／卷次 | 试卷 PDF | 年份／卷次 | 试卷 PDF |
-|---|---|---|---|
-| 2013 | [2013](exams/by-year/2013.pdf) | 2014 | [2014](exams/by-year/2014.pdf) |
-| 2015 | [2015](exams/by-year/2015.pdf) | 2016 | [2016](exams/by-year/2016.pdf) |
-| 2017 | [2017](exams/by-year/2017.pdf) | 2018 | [2018](exams/by-year/2018.pdf) |
-| 2019 | [2019](exams/by-year/2019.pdf) | 2020 | [2020](exams/by-year/2020.pdf) |
-| 2021 | [2021](exams/by-year/2021.pdf) | 2021A | [2021A](exams/by-year/2021A.pdf) |
-| 2022A | [2022A](exams/by-year/2022A.pdf) | 2022B | [2022B](exams/by-year/2022B.pdf) |
-| 2023A | [2023A](exams/by-year/2023A.pdf) | 2023B | [2023B](exams/by-year/2023B.pdf) |
-| 2024A | [2024A](exams/by-year/2024A.pdf) | 2024B | [2024B](exams/by-year/2024B.pdf) |
-| 2025A | [2025A](exams/by-year/2025A.pdf) | | |
+覆盖份数表示某考点出现过的试卷数量。不同考点之间可以重叠，不应相加作为总题数或总分值。
 
-## 仓库结构
+### 逐卷题型热力图
 
-- assets/：报告封面预览、LinX 个人标识与学校标识
-- textbook/：第四版教材
-- reports/考点分析/：考试范围与历年真题考点分析报告
-- reports/考点精讲/：按本班考试范围编写的系统讲解
-- exams/by-year/：2013—2025A 分年份无留白试卷
-- exams/combined/：历年真题留白练习版
+<table align="center">
+  <thead><tr><th align="center">色阶</th><th align="center">含义</th></tr></thead>
+  <tbody>
+    <tr><td align="center">近白</td><td align="center">未直接考查</td></tr>
+    <tr><td align="center">浅蓝</td><td align="center">仅填空</td></tr>
+    <tr><td align="center">中蓝</td><td align="center">仅大题</td></tr>
+    <tr><td align="center">深蓝</td><td align="center">填空与大题均出现</td></tr>
+  </tbody>
+</table>
 
-## 版本与核对
+<p align="center"><strong>统计基础、抽样分布、参数估计与区间估计</strong></p>
+<p align="center"><img src="assets/exam-heatmap-1.png" alt="逐卷题型热力图：统计基础与参数估计" width="100%"></p>
 
-- 两份报告发布的是水印版，逐页核对原版的正文文本、页数、目录、链接、页面尺寸和封面，均一致。
-- 水印核对结果见 [watermark-verification.json](watermark-verification.json)。
-- 全部 21 份学习资料的页数、大小与 SHA-256 校验值见 [manifest.json](manifest.json)。
-- 本仓库归档整理后的 PDF，未包含编译缓存、工作日志、录音及本地审计备份。
+<p align="center"><strong>假设检验、贝叶斯估计、方差分析与回归分析</strong></p>
+<p align="center"><img src="assets/exam-heatmap-2.png" alt="逐卷题型热力图：检验、贝叶斯、方差分析与回归" width="100%"></p>
 
-## 使用说明与权利声明
+色深表示题型组合，不表示难度或分值；完整题号与考点对应关系见考点分析报告。图表来源与校验信息见 [figure-sources.json](assets/figure-sources.json)。
 
-资料用于课程学习与个人复习。考点分析与精讲报告的范围口径以报告正文为准；真题卷次名称按当前校订文件标注。
+## 课程教材
 
-教材、学校标识及历年试卷的相关权利归各自权利人所有。本仓库为个人整理，非学校或出版社官方发布；不对混合来源资料统一授予开源许可。请遵守原出版物与试卷的使用规定，支持正版教材；如有侵权或内容错误，请通过 [Issues](https://github.com/LinX-Wang/nwpu-mathematical-statistics/issues) 联系处理。
+<table align="center">
+  <thead><tr><th align="center">教材</th><th align="center">用途</th><th align="center">文件</th></tr></thead>
+  <tbody><tr><td align="center">《数理统计（第四版）》，科学出版社</td><td align="center">课程教材与复习参考</td><td align="center"><a href="01_课程教材/数理统计（第四版）（科学出版社）.pdf">阅读 / 下载</a></td></tr></tbody>
+</table>
 
-<p><img src="assets/linx-mark.png" alt="LinX 整理制作" width="180"></p>
+教材如无法在线预览，请下载后使用本地 PDF 阅读器打开。
+
+## 文件结构
+
+~~~text
+01_课程教材/
+  数理统计（第四版）（科学出版社）.pdf
+02_复习报告/
+  考点分析/
+    数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf
+  考点精讲/
+    数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf
+03_历年真题（分年无留白版）/
+  2013.pdf … 2025A.pdf
+04_历年真题（整合留白练习版）/
+  西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf
+assets/                       封面、热力图、学校标识与 LinX 标识
+~~~
+
+## 核对与使用
+
+- 两份报告的水印版已逐页核对原版正文文本、页数、目录、链接、页面尺寸和封面；记录见 [watermark-verification.json](watermark-verification.json)。
+- 全部 21 份资料的页数、文件大小与 SHA-256 校验值见 [manifest.json](manifest.json)。
+- 建议顺序：**考点定位 → 精讲学习 → 分年练习 → 留白版复练**。
+- 下载单份资料：打开对应 PDF 后选择下载；下载全部资料：仓库首页选择 **Code → Download ZIP**。
+
+## 署名与资料声明
+
+- 考点分析与考点精讲报告由 LinX 整理制作。
+- 教材、学校标识及历年试卷的相关权利归各自权利人所有。本仓库为个人课程学习资料整理，不代表学校或出版社官方发布，也不对第三方资料授予额外使用许可。
+- 如发现题面、公式或解答错误，欢迎通过 [Issues](https://github.com/LinX-Wang/nwpu-mathematical-statistics/issues) 提交，并注明文件名、从 PDF 首页起计的页序和具体问题。
+
+<div align="center">
+  <img src="assets/linx-mark.png" alt="LinX 整理制作" width="180">
+</div>

@@ -1,127 +1,127 @@
 {
   "documents": [
     {
-      "file": "reports/考点分析/数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf",
+      "file": "02_复习报告/考点分析/数理统计考试范围与历年真题考点分析（2026版）_水印版.pdf",
       "bytes": 459657,
       "pages": 37,
       "sha256": "a99585efa8e7e10ff491b67f53d5f43eb7ce0fe605e3e1c4d4220e6ca1ab2629"
     },
     {
-      "file": "reports/考点精讲/数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf",
+      "file": "02_复习报告/考点精讲/数理统计知识点与考点精讲（考试范围配套版）_水印版.pdf",
       "bytes": 2384141,
       "pages": 285,
       "sha256": "5a06092d31491db05f45b42c264364ea91088c2e88fde29d9f811d1b5c00487a"
     },
     {
-      "file": "textbook/数理统计（第四版）（科学出版社）.pdf",
+      "file": "01_课程教材/数理统计（第四版）（科学出版社）.pdf",
       "bytes": 56542390,
       "pages": 329,
       "sha256": "ad88b9e8e9978f5aad9345d0160802ac38aed2f42bcfdbafe2fc1e27f798204f"
     },
     {
-      "file": "exams/combined/西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf",
+      "file": "04_历年真题（整合留白练习版）/西北工业大学数理统计历年试卷（2013—2025A）_留白练习版.pdf",
       "bytes": 462638,
       "pages": 164,
       "sha256": "d761483f2b9f37bc3914dfc978245d024ab6e3bf901afa03a96ef132aa116149"
     },
     {
-      "file": "exams/by-year/2013.pdf",
+      "file": "03_历年真题（分年无留白版）/2013.pdf",
       "bytes": 84383,
       "pages": 3,
       "sha256": "d9b1826c92ea2b373bc4747b2363ba23b771df4b4f6806066e81c1a8785a0b39"
     },
     {
-      "file": "exams/by-year/2014.pdf",
+      "file": "03_历年真题（分年无留白版）/2014.pdf",
       "bytes": 85497,
       "pages": 3,
       "sha256": "d510fb0039e32d9d8a3f916e38434f7806018811d8107a7ba1fd4b3210a9845c"
     },
     {
-      "file": "exams/by-year/2015.pdf",
+      "file": "03_历年真题（分年无留白版）/2015.pdf",
       "bytes": 90566,
       "pages": 2,
       "sha256": "c7051849dd1a1429bb2a1a53dbd0ebd3471eed9eaf1d1dd9ad131818e5aad9d4"
     },
     {
-      "file": "exams/by-year/2016.pdf",
+      "file": "03_历年真题（分年无留白版）/2016.pdf",
       "bytes": 89086,
       "pages": 3,
       "sha256": "b566e58b65a457fe85b8124b8773412ebe899dfe06bfb9e05412cdc003e0e922"
     },
     {
-      "file": "exams/by-year/2017.pdf",
+      "file": "03_历年真题（分年无留白版）/2017.pdf",
       "bytes": 78916,
       "pages": 3,
       "sha256": "181a39ab4cebbd0d684fe37d51987d42c3e9293b18f34842418947e610946c54"
     },
     {
-      "file": "exams/by-year/2018.pdf",
+      "file": "03_历年真题（分年无留白版）/2018.pdf",
       "bytes": 88019,
       "pages": 2,
       "sha256": "9c36312dd1ca2f1b262f9b180b15d235bbe8f9dcad990418178b71f12d33b864"
     },
     {
-      "file": "exams/by-year/2019.pdf",
+      "file": "03_历年真题（分年无留白版）/2019.pdf",
       "bytes": 92758,
       "pages": 3,
       "sha256": "26715a2c19d89bb79595aae093c796af49e7bac33237053ee517cd866443b5c8"
     },
     {
-      "file": "exams/by-year/2020.pdf",
+      "file": "03_历年真题（分年无留白版）/2020.pdf",
       "bytes": 91115,
       "pages": 2,
       "sha256": "7f38c42ebc308e0b64f195aa28a50aabdc1d67bb013806cf5bf1845d3b268bc4"
     },
     {
-      "file": "exams/by-year/2021.pdf",
+      "file": "03_历年真题（分年无留白版）/2021.pdf",
       "bytes": 89517,
       "pages": 2,
       "sha256": "5ccc069dfad35ab2f1ab31ad14877af1eab5060730585e9000174462442fa4c4"
     },
     {
-      "file": "exams/by-year/2021A.pdf",
+      "file": "03_历年真题（分年无留白版）/2021A.pdf",
       "bytes": 86745,
       "pages": 3,
       "sha256": "c8422afc881d9933f3e49343ddf8797ac17111f340e78345bb53dea145beb6ac"
     },
     {
-      "file": "exams/by-year/2022A.pdf",
+      "file": "03_历年真题（分年无留白版）/2022A.pdf",
       "bytes": 85302,
       "pages": 3,
       "sha256": "977928769febe632d0304d812131d47e31ea7c9f262353df362b9c6c231daf9b"
     },
     {
-      "file": "exams/by-year/2022B.pdf",
+      "file": "03_历年真题（分年无留白版）/2022B.pdf",
       "bytes": 97311,
       "pages": 3,
       "sha256": "6a416a74ddc80d820ea6cb05d67e7a96350215d9d3ec86fab77654be679b79d7"
     },
     {
-      "file": "exams/by-year/2023A.pdf",
+      "file": "03_历年真题（分年无留白版）/2023A.pdf",
       "bytes": 102115,
       "pages": 3,
       "sha256": "495b5181117dc31f1b5b3774ce7fd293dfefd1d6acefea1d15c29d8eb5f9759b"
     },
     {
-      "file": "exams/by-year/2023B.pdf",
+      "file": "03_历年真题（分年无留白版）/2023B.pdf",
       "bytes": 87615,
       "pages": 2,
       "sha256": "d999f435b725dc34afbb5e13ba5fc7f1e84a495edf11f303ccee6e642e91cde4"
     },
     {
-      "file": "exams/by-year/2024A.pdf",
+      "file": "03_历年真题（分年无留白版）/2024A.pdf",
       "bytes": 101898,
       "pages": 3,
       "sha256": "1605712fdebffb2f474c1329edca4375f670a180d9f9fcb84e65273b18334174"
     },
     {
-      "file": "exams/by-year/2024B.pdf",
+      "file": "03_历年真题（分年无留白版）/2024B.pdf",
       "bytes": 96734,
       "pages": 2,
       "sha256": "dfe8f3672107c3bc74060331014a5a589b6b10ed6e38372e3c502e4eaf00e29b"
     },
     {
-      "file": "exams/by-year/2025A.pdf",
+      "file": "03_历年真题（分年无留白版）/2025A.pdf",
       "bytes": 96761,
       "pages": 3,
       "sha256": "bdffc0382cdb2685ea81104d475f31001874c236d69ed8144a4870d8b64727c8"

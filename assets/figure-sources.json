@@ -1,0 +1,436 @@
+{
+    "sources":  {
+                    "exam-heatmap-1.png":  {
+                                               "source":  "figures\\current_heatmap_1.tex",
+                                               "sha256":  "969fac77901d92ea488057ede2b8fadd92913f70a73faaf0428bfe9c39cb30c7"
+                                           },
+                    "exam-heatmap-2.png":  {
+                                               "source":  "figures\\current_heatmap_2.tex",
+                                               "sha256":  "18019049cad959199106b21d93a8a81bdd68c1725ffe20330678e00e74364f06"
+                                           },
+                    "topic-coverage.png":  {
+                                               "source":  "chapters/focused_frequency.tex",
+                                               "sha256":  "3ed776827105455444b4f411ba34ff402fefc607c968faecb7d100e24ca543f4",
+                                               "displayed_topics":  [
+                                                                        {
+                                                                            "topic":  "极大似然估计",
+                                                                            "section":  "2.2",
+                                                                            "covered_papers":  17,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  6,
+                                                                            "big_questions":  17
+                                                                        },
+                                                                        {
+                                                                            "topic":  "单因素方差分析",
+                                                                            "section":  "5.1",
+                                                                            "covered_papers":  15,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  0,
+                                                                            "big_questions":  15
+                                                                        },
+                                                                        {
+                                                                            "topic":  "矩估计",
+                                                                            "section":  "2.2",
+                                                                            "covered_papers":  14,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  11,
+                                                                            "big_questions":  4
+                                                                        },
+                                                                        {
+                                                                            "topic":  "充分统计量",
+                                                                            "section":  "1.2",
+                                                                            "covered_papers":  14,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  13,
+                                                                            "big_questions":  1
+                                                                        },
+                                                                        {
+                                                                            "topic":  "最小方差无偏估计",
+                                                                            "section":  "2.3",
+                                                                            "covered_papers":  14,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  5,
+                                                                            "big_questions":  10
+                                                                        },
+                                                                        {
+                                                                            "topic":  "后验分布与贝叶斯估计",
+                                                                            "section":  "3.3",
+                                                                            "covered_papers":  14,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  0,
+                                                                            "big_questions":  14
+                                                                        },
+                                                                        {
+                                                                            "topic":  "无偏性与无偏估计",
+                                                                            "section":  "2.1",
+                                                                            "covered_papers":  12,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  10,
+                                                                            "big_questions":  6
+                                                                        },
+                                                                        {
+                                                                            "topic":  "样本描述与样本矩",
+                                                                            "section":  "1.1",
+                                                                            "covered_papers":  11,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  16,
+                                                                            "big_questions":  2
+                                                                        },
+                                                                        {
+                                                                            "topic":  "t分布构造与分位数",
+                                                                            "section":  "1.3",
+                                                                            "covered_papers":  11,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  6,
+                                                                            "big_questions":  8
+                                                                        },
+                                                                        {
+                                                                            "topic":  "一般线性模型最小二乘",
+                                                                            "section":  "6.2",
+                                                                            "covered_papers":  11,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  1,
+                                                                            "big_questions":  10
+                                                                        },
+                                                                        {
+                                                                            "topic":  "F分布及其性质",
+                                                                            "section":  "1.3",
+                                                                            "covered_papers":  10,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  6,
+                                                                            "big_questions":  6
+                                                                        },
+                                                                        {
+                                                                            "topic":  "信息量、CRLB与有效估计",
+                                                                            "section":  "2.3",
+                                                                            "covered_papers":  10,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  5,
+                                                                            "big_questions":  6
+                                                                        },
+                                                                        {
+                                                                            "topic":  "卡方分布与平方和",
+                                                                            "section":  "1.3",
+                                                                            "covered_papers":  9,
+                                                                            "total_papers":  17,
+                                                                            "fill_blanks":  6,
+                                                                            "big_questions":  6
+                                                                        }
+                                                                    ]
+                                           }
+                },
+    "all_topic_coverage":  [
+                               {
+                                   "topic":  "样本描述与样本矩",
+                                   "section":  "1.1",
+                                   "covered_papers":  11,
+                                   "total_papers":  17,
+                                   "fill_blanks":  16,
+                                   "big_questions":  2
+                               },
+                               {
+                                   "topic":  "次序统计量",
+                                   "section":  "1.4",
+                                   "covered_papers":  7,
+                                   "total_papers":  17,
+                                   "fill_blanks":  9,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "经验分布函数",
+                                   "section":  "1.1",
+                                   "covered_papers":  1,
+                                   "total_papers":  17,
+                                   "fill_blanks":  1,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "正态线性组合与协方差",
+                                   "section":  "1.3",
+                                   "covered_papers":  6,
+                                   "total_papers":  17,
+                                   "fill_blanks":  6,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "卡方分布与平方和",
+                                   "section":  "1.3",
+                                   "covered_papers":  9,
+                                   "total_papers":  17,
+                                   "fill_blanks":  6,
+                                   "big_questions":  6
+                               },
+                               {
+                                   "topic":  "t分布构造与分位数",
+                                   "section":  "1.3",
+                                   "covered_papers":  11,
+                                   "total_papers":  17,
+                                   "fill_blanks":  6,
+                                   "big_questions":  8
+                               },
+                               {
+                                   "topic":  "F分布及其性质",
+                                   "section":  "1.3",
+                                   "covered_papers":  10,
+                                   "total_papers":  17,
+                                   "fill_blanks":  6,
+                                   "big_questions":  6
+                               },
+                               {
+                                   "topic":  "多元正态与二次型",
+                                   "section":  "1.3",
+                                   "covered_papers":  8,
+                                   "total_papers":  17,
+                                   "fill_blanks":  13,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "矩估计",
+                                   "section":  "2.2",
+                                   "covered_papers":  14,
+                                   "total_papers":  17,
+                                   "fill_blanks":  11,
+                                   "big_questions":  4
+                               },
+                               {
+                                   "topic":  "极大似然估计",
+                                   "section":  "2.2",
+                                   "covered_papers":  17,
+                                   "total_papers":  17,
+                                   "fill_blanks":  6,
+                                   "big_questions":  17
+                               },
+                               {
+                                   "topic":  "充分统计量",
+                                   "section":  "1.2",
+                                   "covered_papers":  14,
+                                   "total_papers":  17,
+                                   "fill_blanks":  13,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "完备性",
+                                   "section":  "1.2",
+                                   "covered_papers":  7,
+                                   "total_papers":  17,
+                                   "fill_blanks":  7,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "无偏性与无偏估计",
+                                   "section":  "2.1",
+                                   "covered_papers":  12,
+                                   "total_papers":  17,
+                                   "fill_blanks":  10,
+                                   "big_questions":  6
+                               },
+                               {
+                                   "topic":  "最小方差无偏估计",
+                                   "section":  "2.3",
+                                   "covered_papers":  14,
+                                   "total_papers":  17,
+                                   "fill_blanks":  5,
+                                   "big_questions":  10
+                               },
+                               {
+                                   "topic":  "信息量、CRLB与有效估计",
+                                   "section":  "2.3",
+                                   "covered_papers":  10,
+                                   "total_papers":  17,
+                                   "fill_blanks":  5,
+                                   "big_questions":  6
+                               },
+                               {
+                                   "topic":  "MSE与估计量比较",
+                                   "section":  "2.1",
+                                   "covered_papers":  6,
+                                   "total_papers":  17,
+                                   "fill_blanks":  4,
+                                   "big_questions":  4
+                               },
+                               {
+                                   "topic":  "相合性",
+                                   "section":  "2.1",
+                                   "covered_papers":  3,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  3
+                               },
+                               {
+                                   "topic":  "单总体均值区间",
+                                   "section":  "2.4",
+                                   "covered_papers":  8,
+                                   "total_papers":  17,
+                                   "fill_blanks":  5,
+                                   "big_questions":  3
+                               },
+                               {
+                                   "topic":  "单总体方差区间",
+                                   "section":  "2.4",
+                                   "covered_papers":  4,
+                                   "total_papers":  17,
+                                   "fill_blanks":  5,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "双总体均值差区间",
+                                   "section":  "2.4",
+                                   "covered_papers":  5,
+                                   "total_papers":  17,
+                                   "fill_blanks":  2,
+                                   "big_questions":  4
+                               },
+                               {
+                                   "topic":  "方差比区间",
+                                   "section":  "2.4",
+                                   "covered_papers":  1,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "单总体均值检验",
+                                   "section":  "4.2",
+                                   "covered_papers":  4,
+                                   "total_papers":  17,
+                                   "fill_blanks":  1,
+                                   "big_questions":  3
+                               },
+                               {
+                                   "topic":  "单总体方差检验",
+                                   "section":  "4.2",
+                                   "covered_papers":  3,
+                                   "total_papers":  17,
+                                   "fill_blanks":  2,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "双总体均值检验",
+                                   "section":  "4.2",
+                                   "covered_papers":  7,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  7
+                               },
+                               {
+                                   "topic":  "双总体方差检验",
+                                   "section":  "4.2",
+                                   "covered_papers":  6,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  6
+                               },
+                               {
+                                   "topic":  "势函数与两类错误",
+                                   "section":  "4.1",
+                                   "covered_papers":  6,
+                                   "total_papers":  17,
+                                   "fill_blanks":  7,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "Pearson拟合优度检验",
+                                   "section":  "4.3",
+                                   "covered_papers":  8,
+                                   "total_papers":  17,
+                                   "fill_blanks":  11,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "单样本Kolmogorov检验",
+                                   "section":  "4.3",
+                                   "covered_papers":  3,
+                                   "total_papers":  17,
+                                   "fill_blanks":  5,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "两样本Smirnov检验",
+                                   "section":  "4.3",
+                                   "covered_papers":  1,
+                                   "total_papers":  17,
+                                   "fill_blanks":  2,
+                                   "big_questions":  0
+                               },
+                               {
+                                   "topic":  "后验分布与贝叶斯估计",
+                                   "section":  "3.3",
+                                   "covered_papers":  14,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  14
+                               },
+                               {
+                                   "topic":  "加权损失贝叶斯估计",
+                                   "section":  "3.3",
+                                   "covered_papers":  7,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  7
+                               },
+                               {
+                                   "topic":  "风险与贝叶斯风险",
+                                   "section":  "3.1",
+                                   "covered_papers":  7,
+                                   "total_papers":  17,
+                                   "fill_blanks":  1,
+                                   "big_questions":  6
+                               },
+                               {
+                                   "topic":  "单因素方差分析",
+                                   "section":  "5.1",
+                                   "covered_papers":  15,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  15
+                               },
+                               {
+                                   "topic":  "双因素无重复方差分析",
+                                   "section":  "5.2",
+                                   "covered_papers":  3,
+                                   "total_papers":  17,
+                                   "fill_blanks":  1,
+                                   "big_questions":  2
+                               },
+                               {
+                                   "topic":  "一般线性模型最小二乘",
+                                   "section":  "6.2",
+                                   "covered_papers":  11,
+                                   "total_papers":  17,
+                                   "fill_blanks":  1,
+                                   "big_questions":  10
+                               },
+                               {
+                                   "topic":  "一元线性回归",
+                                   "section":  "6.1",
+                                   "covered_papers":  5,
+                                   "total_papers":  17,
+                                   "fill_blanks":  2,
+                                   "big_questions":  5
+                               },
+                               {
+                                   "topic":  "多元线性回归",
+                                   "section":  "6.2",
+                                   "covered_papers":  1,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  1
+                               },
+                               {
+                                   "topic":  "回归系数与线性假设检验",
+                                   "section":  "6.1",
+                                   "covered_papers":  4,
+                                   "total_papers":  17,
+                                   "fill_blanks":  0,
+                                   "big_questions":  4
+                               },
+                               {
+                                   "topic":  "估计量分布与误差方差",
+                                   "section":  "6.2",
+                                   "covered_papers":  3,
+                                   "total_papers":  17,
+                                   "fill_blanks":  1,
+                                   "big_questions":  2
+                               }
+                           ]
+}
